@@ -1,0 +1,21 @@
+[project]
+name = "storagem"
+version = "0.1.0"
+description = "MCP Server to provide storage analyzing capabilities to AI Agents."
+readme = "README.md"
+authors = [
+    { name = "Mohammad Kamrul Hasan", email = "kamrulhasan59246@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "duckdb>=1.5.2",
+    "httpx>=0.28.1",
+    "langchain>=1.2.17",
+]
+
+[project.scripts]
+storagem = "storagem:main"
+
+[build-system]
+requires = ["uv_build>=0.9.26,<0.10.0"]
+build-backend = "uv_build"
